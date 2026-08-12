@@ -1,19 +1,19 @@
 alerts:
-  - name: TODO_alert_1
-    severity: TODO
-    condition: TODO
+  - name: api-tail-latency-slo-breach
+    severity: warning
+    condition: p95(response_sent.latency_ms) > 3000 for 10m
     type: symptom-based
-    owner: TODO
+    owner: platform-oncall
     runbook: docs/alerts.md#alert-1
-  - name: TODO_alert_2
-    severity: TODO
-    condition: TODO
+  - name: api-error-rate-slo-breach
+    severity: critical
+    condition: request_failed / request_received * 100 > 2 for 5m
     type: symptom-based
-    owner: TODO
+    owner: platform-oncall
     runbook: docs/alerts.md#alert-2
-  - name: TODO_alert_3
-    severity: TODO
-    condition: TODO
+  - name: answer-quality-degradation
+    severity: warning
+    condition: mean(response_sent.quality_score) < 0.75 for 15m
     type: symptom-based
-    owner: TODO
+    owner: ai-product-oncall
     runbook: docs/alerts.md#alert-3
