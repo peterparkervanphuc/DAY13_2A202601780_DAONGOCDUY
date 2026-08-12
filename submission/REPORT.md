@@ -18,7 +18,7 @@ document deliberately does not claim evidence that has not been collected.
 - Final commit SHA: run `git rev-parse HEAD` after committing.
 - Hoàng Trường Giang (2A202601224): Team Lead; integration,
   dashboard/SLO/alerts, and final demo.
-- Đào Ngọc Duy: structured logging, PII redaction, tracing/prompt versioning,
+- Đào Ngọc Duy (2A202601780): structured logging, PII redaction, tracing/prompt versioning,
   and incident report.
 
 
